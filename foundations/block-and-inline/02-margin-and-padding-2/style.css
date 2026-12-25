@@ -1,20 +1,35 @@
 body {
   background: gray;
   font-family: sans-serif;
+  font-size: 16px;
+  box-sizing: border-box;
 }
 
 .card {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 10px 0px 2px;
 }
 
 .title,
 .content,
 .button-container {
+  font-size: 16px;
   background: dodgerblue;
+  padding: 18px;
+  margin: 10px;
 }
+
+.button-container {
+  text-align: center;
+  padding: 8px;
+}
+
 
 button {
   background: white;
+  margin: 0 auto;
+  display: block;
+  padding: 8px 24px;
 }
